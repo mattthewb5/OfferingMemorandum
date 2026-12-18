@@ -1,33 +1,33 @@
 {
-  "last_updated": "2026-12-17T12:43:57.947513",
-  "total_incidents": 51734,
+  "last_updated": "2026-12-18T12:22:20.546731",
+  "total_incidents": 51944,
   "date_range": {
     "min": "2026-01-18",
-    "max": "2026-12-17"
+    "max": "2026-12-18"
   },
   "sources": {
-    "weekly_api": 51734
+    "weekly_api": 51944
   },
   "categories": {
-    "OTHER": 32503,
-    "PROPERTY": 12609,
-    "VIOLENT": 6622
+    "OTHER": 32640,
+    "PROPERTY": 12665,
+    "VIOLENT": 6639
   },
   "geocoding": {
-    "total": 51734,
-    "geocoded": 46989,
+    "total": 51944,
+    "geocoded": 47177,
     "pct_geocoded": 90.8
   },
   "cities": {
-    "ALEX": 8174,
-    "FLCH": 5223,
-    "Alexandria": 4095,
-    "FRFX": 3902,
-    "RSTN": 2957,
-    "SFLD": 2178,
-    "MCLN": 1951,
-    "ANDL": 1916,
-    "CENT": 1772,
-    "Fairfax": 1703
+    "ALEX": 8200,
+    "FLCH": 5243,
+    "Alexandria": 4113,
+    "FRFX": 3920,
+    "RSTN": 2970,
+    "SFLD": 2188,
+    "MCLN": 1959,
+    "ANDL": 1928,
+    "CENT": 1774,
+    "Fairfax": 1711
   }
 }
